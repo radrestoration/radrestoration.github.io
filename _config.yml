@@ -1,3 +1,7 @@
 theme: jekyll-theme-minimal
 title: Rad Restoration
 description: github projects
+
+# README.md is for people reading the repository, not a page of the site
+exclude:
+  - README.md
