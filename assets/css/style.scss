@@ -3,17 +3,19 @@
 
 @import "{{ site.theme }}";
 
-/* The theme's text column is too narrow for a table with three pictures. */
-@media screen and (min-width: 1280px) {
-  .wrapper { width: 1220px; }
-  header, footer { width: 220px; }
-  section { width: 960px; }
-}
+/* One wide column: no sidebar. */
+.wrapper { width: auto; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+section, footer { float: none; width: auto; }
+footer { position: static; margin-top: 30px; }
 
-/* Narrow screens: scroll the table rather than shrink the pictures away. */
-section table { display: block; overflow-x: auto; }
+/* Same column widths in every group's table; narrow screens scroll sideways. */
+.tablewrap { overflow-x: auto; }
+section table { display: table; table-layout: fixed; width: 100%; min-width: 940px; }
+section th:nth-child(1) { width: 38%; }
+section th:nth-child(2) { width: 14%; }
+section th:nth-child(3) { width: 48%; }
 section td:last-child { white-space: nowrap; }
-section td img { max-width: none; width: 150px; height: auto; }
+section td img { max-width: none; width: 150px; height: auto; vertical-align: middle; }
 
 /* Platform (and the other columns) line up with the top of the row. */
 section th, section td { vertical-align: top; }

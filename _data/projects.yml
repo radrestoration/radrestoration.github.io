@@ -6,7 +6,7 @@
     - repo: glider-4.0
       title: "Glider 4.0"
       platform: "BBC Master 128"
-      description: "John Calhoun's Macintosh game: steer a paper glider through a house on the air from the floor vents."
+      description: "John Calhoun's Macintosh game: steer a paper glider through a house on the air from the floor vents. Port to BBC Master and Commodore 64."
       shots:
         - { file: bbc-title, alt: "the title screen" }
         - { file: bbc-room1, alt: "room 1" }
@@ -14,7 +14,7 @@
     - repo: petscii-robots-bbc
       title: "Attack of the PETSCII Robots"
       platform: "BBC Master 128"
-      description: "David Murray's game of clearing a base of hostile robots. Beta."
+      description: "David Murray's game of clearing a base of hostile robots."
       shots:
         - { file: title, alt: "the title screen" }
         - { file: play1, alt: "level 1" }
@@ -22,7 +22,7 @@
   projects:
     - repo: santas-sleigh
       title: "Santa's Sleigh"
-      platform: "Commodore 64, VIC-20 (unexpanded)"
+      platform: "Commodore 64, VIC-20"
       description: "Fly the sleigh round a warehouse to recover the stolen presents. From a 1986 *Micro User* type-in by Andrew Waite."
       shots:
         - { file: c64-room, alt: "C64, the first room" }
@@ -55,7 +55,7 @@
     - repo: 1541-diagnostic
       title: "Drive Diagnostic Cartridge"
       platform: "Commodore 64 with 1541, 1570 or 1571 drive"
-      description: "Tests a disk drive's electronics and mechanics and reports in plain language. Test version."
+      description: "Comprehensive 1541/1571 Drive Diagnosis tool, work in progress."
       shots:
         - { file: menu, alt: "the main menu" }
         - { file: baseline, alt: "baseline tests" }
@@ -65,7 +65,7 @@
     - repo: sparc-linux-redux
       title: "Sparc Linux Redux"
       platform: "Sun Ultra 5/10"
-      description: "Scripts that build a lean 64-bit Debian with a current kernel and a CDE desktop. Proof of concept."
+      description: "Modern Debian-based Linux with 7.3 kernel for Sun Ultra 5/10. Includes CDE desktop."
       download: false
       shots:
         - { file: cde-desktop, alt: "the CDE desktop" }

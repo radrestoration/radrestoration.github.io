@@ -2,10 +2,18 @@
 layout: default
 ---
 
-Ports and restorations for old computers. Contact: <contact@radrestoration.com>
+# Rad Restoration
+
+Retro ports and tools, with source and downloads.
+
+* Contact: <contact@radrestoration.com>
+* [Check out my eBay listings](https://www.ebay.com/usr/radrestoration80s)
+* [GitHub Projects](https://github.com/radrestoration)
+
 {% for section in site.data.projects %}
 ## {{ section.group }}
 
+<div class="tablewrap">
 <table>
   <thead>
     <tr><th>Project</th><th>Platform</th><th>Screenshots</th></tr>
@@ -28,4 +36,5 @@ Ports and restorations for old computers. Contact: <contact@radrestoration.com>
 {%- endfor %}
   </tbody>
 </table>
+</div>
 {% endfor %}
