@@ -40,11 +40,19 @@
     - repo: Galaforce1C64
       title: "Galaforce 1"
       platform: "Commodore 64"
-      description: "Kevin Edwards' BBC Micro shoot-'em-up in the Galaxian style."
+      description: "Kevin Edwards' BBC Micro shoot-'em-up in the Galaxian style with Martin Galway sound track."
       shots:
         - { file: title, alt: "the title screen" }
         - { file: gameplay1, alt: "zone 1" }
         - { file: swarm, alt: "the swarm" }
+    - repo: CrazeeRider
+      title: "Crazee Rider"
+      platform: "Commodore 64"
+      description: "Kevin Edwards' BBC Micro motorbike racing game. Port of the enhanced version with full length Martin Galway soundtrack."
+      shots:
+        - { file: c64-title, alt: "the title screen" }
+        - { file: c64-race, alt: "passing the pack" }
+        - { file: c64-bend, alt: "leaning into a bend" }
     - repo: CodenameDroid
       title: "Codename Droid: Stryker's Run Part 2"
       platform: "Commodore 64"
