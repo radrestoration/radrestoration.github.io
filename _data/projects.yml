@@ -16,8 +16,9 @@
       platform: "BBC Master 128"
       description: "David Murray's game of clearing a base of hostile robots."
       shots:
-        - { file: title, alt: "the title screen" }
-        - { file: play1, alt: "level 1" }
+        - { file: title, alt: "The Title Screen" }
+        - { file: play1, alt: "Level 1" }
+        - { file: map,   alt: "Map" }
 - group: "Commodore"
   projects:
     - repo: santas-sleigh
