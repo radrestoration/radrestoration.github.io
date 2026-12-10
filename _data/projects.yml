@@ -45,6 +45,14 @@
         - { file: title, alt: "the title screen" }
         - { file: gameplay1, alt: "zone 1" }
         - { file: swarm, alt: "the swarm" }
+    - repo: Galaforce2C64
+      title: "Galaforce 2"
+      platform: "Commodore 64"
+      description: "Kevin Edwards' sequel, <em>Aliens' Revenge</em>, with Martin Galway's music and the original loading screens."
+      shots:
+        - { file: title, alt: "the title screen" }
+        - { file: gameplay1, alt: "galaxy 1" }
+        - { file: gameplay2, alt: "galaxy 3" }
     - repo: CrazeeRider
       title: "Crazee Rider"
       platform: "Commodore 64"
