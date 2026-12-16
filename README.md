@@ -1,6 +1,6 @@
 # radrestoration.github.io
 
-The source of <https://radrestoration.github.io>.
+The source of <https://radrestoration.com>.
 
 - The project list is in `_data/projects.yml`. To add a project, copy an entry and change it.
 - `index.md` is the page: title, contact and eBay links at the top, then the tables built from that list.
