@@ -61,6 +61,14 @@
         - { file: c64-title, alt: "the title screen" }
         - { file: c64-race, alt: "passing the pack" }
         - { file: c64-bend, alt: "leaning into a bend" }
+    - repo: StrykersRun
+      title: "Stryker's Run"
+      platform: "Commodore 64"
+      description: "Superior Software's 1986 BBC Micro run-and-gun, with Martin Galway's music, and the Redux gameplay variations."
+      shots:
+        - { file: title, alt: "the title screen" }
+        - { file: play1, alt: "the HUD and soldiers" }
+        - { file: play2, alt: "a helicopter to climb into" }
     - repo: CodenameDroid
       title: "Codename Droid: Stryker's Run Part 2"
       platform: "Commodore 64"
