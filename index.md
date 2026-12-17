@@ -23,7 +23,7 @@ Retro ports and tools, with source and downloads.
 {%- assign url = "https://github.com/radrestoration/" | append: p.repo %}
 {%- assign raw = "https://raw.githubusercontent.com/radrestoration/" | append: p.repo | append: "/main/screenshots/" %}
     <tr>
-      <td><strong><a href="{{ url }}">{{ p.title | escape }}</a></strong><br>
+      <td><strong><a href="/{{ p.repo }}/">{{ p.title | escape }}</a></strong><br>
         {{ p.description | markdownify | remove: "<p>" | remove: "</p>" | strip }}<br>
         <a href="{{ url }}">Source</a>{% unless p.download == false %} · <a href="{{ url }}/releases/latest">Download</a>{% endunless %}</td>
       <td>{{ p.platform | escape }}</td>
