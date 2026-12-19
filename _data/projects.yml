@@ -29,6 +29,14 @@
         - { file: c64-room, alt: "C64, the first room" }
         - { file: c64-enemies, alt: "C64, the spider and bouncers" }
         - { file: vic20-room, alt: "VIC-20, the first room" }
+    - repo: Tutankhamen
+      title: "The Tombs of Tutankhamen"
+      platform: "Commodore 64, VIC-20"
+      description: "Jonathan Temple's 1986 BBC Micro type-in from Beebug: explore the tombs, collect the crowns and escape. Port to C64 and the unexpanded VIC-20."
+      shots:
+        - { file: c64-title, alt: "C64, the title screen" }
+        - { file: c64-room3, alt: "C64, the first room" }
+        - { file: vic20-room3, alt: "VIC-20, the first room" }
     - repo: glider-4.0
       title: "Glider 4.0"
       platform: "Commodore 64"
