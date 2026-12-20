@@ -27,6 +27,14 @@
         - { file: city-street, alt: "a street in Skara Brae" }
         - { file: fight-round, alt: "a fight" }
         - { file: hero-sheet, alt: "a hero's sheet" }
+    - repo: AlteredBeast
+      title: "Altered Beast"
+      platform: "BBC Master 128"
+      description: "Michael J Archer's 1989 Commodore 64 version of the Sega arcade game: five levels, the beast forms and end monsters. Port from the C64 source."
+      shots:
+        - { file: boss, alt: "an end monster" }
+        - { file: play1, alt: "level 1" }
+        - { file: play3, alt: "level 5" }
 - group: "Commodore"
   projects:
     - repo: santas-sleigh
