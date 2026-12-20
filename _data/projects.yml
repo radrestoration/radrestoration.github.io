@@ -19,6 +19,14 @@
         - { file: title, alt: "The Title Screen" }
         - { file: play1, alt: "Level 1" }
         - { file: map,   alt: "Map" }
+    - repo: bards-tale
+      title: "The Bard's Tale"
+      platform: "BBC Master 128"
+      description: "Michael Cranford's 1985 role-playing game: Skara Brae, sixteen dungeon levels, combat, spells and music. Port from the Spectrum and C64 versions; the release is the source, and <code>make ssd</code> builds the disc."
+      shots:
+        - { file: city-street, alt: "a street in Skara Brae" }
+        - { file: fight-round, alt: "a fight" }
+        - { file: hero-sheet, alt: "a hero's sheet" }
 - group: "Commodore"
   projects:
     - repo: santas-sleigh
