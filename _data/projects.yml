@@ -118,3 +118,13 @@
       download: false
       shots:
         - { file: cde-desktop, alt: "the CDE desktop" }
+- group: "RISC OS"
+  projects:
+    - repo: riscos-x86-64
+      title: "RISC OS on Linux for x86-64 PCs"
+      platform: "64-bit Intel and AMD PCs"
+      description: "RISC OS 5 as a bootable USB image for ordinary PCs and laptops, on Debian, with x86-64 builds of NetSurf, OpenTTD and Paint. Builds on Andrew Youll's RISC OS on Linux."
+      shots:
+        - { file: desktop, alt: "the desktop" }
+        - { file: openttd, alt: "OpenTTD" }
+        - { file: benchmark, alt: "the benchmark built for ARM and x86-64" }
